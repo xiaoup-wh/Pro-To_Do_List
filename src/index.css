@@ -1,0 +1,6 @@
+/**
+ * 全局样式入口文件
+ * @import "tailwindcss" 引入 Tailwind CSS 框架的所有样式
+ * 引入后就可以在组件中使用 className="..." 来快速写样式了
+ */
+@import "tailwindcss";

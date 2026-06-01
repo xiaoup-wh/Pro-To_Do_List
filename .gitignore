@@ -1,0 +1,42 @@
+# 依赖目录（npm install 自动生成，不需要提交）
+node_modules
+
+# 构建产物（npm run build 生成，部署时用，不需要提交）
+dist
+dist-ssr
+
+# 日志文件
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 本地配置文件
+*.local
+
+# Claude Code 配置（工具配置，与项目无关）
+.claude
+
+# 项目说明文档（本地参考用，不需要提交）
+给小白的项目说明书.md
+产品文档.md
+技术文档.md
+
+# 编辑器配置（每个人电脑不同，不需要提交）
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 临时文件
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
